@@ -22,15 +22,15 @@ cd classnote-public-edition
 
 ### 2. 建立 Google OAuth (Google 登入，選用)
 
-1.前往 [Google Cloud Console](https://console.cloud.google.com)
-2.建立新專案（或使用現有專案）
-3.設定 OAuth同意畫面
-4.新增憑證
-5.啟用 API
-6.前往 [Firebase Console](https://console.firebase.google.com/)
-7.建立新專案（或使用現有專案），匯入 Google Cloud 專案
-8.新增 Android App，Package name 填 `com.rendy.classnote`
-9.下載 `google-services.json`，放到 `app/` 目錄
+1. 前往 [Google Cloud Console](https://console.cloud.google.com)
+2. 建立新專案（或使用現有專案）
+3. 設定 OAuth同意畫面
+4. 新增憑證
+5. 啟用 API
+6. 前往 [Firebase Console](https://console.firebase.google.com/)
+7. 建立新專案（或使用現有專案），匯入 Google Cloud 專案
+8. 新增 Android App，Package name 填 `com.rendy.classnote`
+9. 下載 `google-services.json`，放到 `app/` 目錄
 
 ### 3. 建立 MSAL 設定檔（Microsoft 登入，選用）
 
