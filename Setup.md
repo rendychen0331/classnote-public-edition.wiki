@@ -1,3 +1,7 @@
+>[!NOTE]
+>這是給想自行Build APK的使用者看的，想直接用可下載[最新的APK版本](https://github.com/rendychen0331/classnote-public-edition/releases)
+
+
 # 設定與安裝
 
 ## 環境需求
