@@ -73,6 +73,7 @@ ClassNote 支援多個 AI 模型進行通知辨識與課堂摘要，至少需設
 
 設定完成後，在 App 的**設定 → Microsoft 同步**頁面登入 Microsoft 帳號。
 
+>[!IMPORTANT]
 > ⚠️ Teams 作業同步僅支援教育版或企業版帳號（Microsoft 365 A1/A3/A5 或 E 系列）。
 
 ---
