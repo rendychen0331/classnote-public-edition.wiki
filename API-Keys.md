@@ -46,9 +46,11 @@ ClassNote 支援多個 AI 模型進行通知辨識與課堂摘要，至少需設
 
 ---
 
-### Mimo
+### Xiaomi MiMo
 
-1. 前往 Mimo 開發者後台取得 API Key
+使用 OpenAI 相容格式，Endpoint：`https://api.xiaomimimo.com/v1/chat/completions`，模型：`mimo-v2.5`
+
+1. 前往 [Xiaomi MiMo 開發者平台](https://xiaomimimo.com/) 申請 API Key
 2. 貼到 App 設定的「Mimo API Key」欄位
 
 ---
